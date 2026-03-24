@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\JosueBolivar\\source\\repos\\ASPWorker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{27151877-EE9C-48DC-9D5B-08921F11AC95}|ASPWorker.csproj|c:\\users\\josuebolivar\\source\\repos\\aspworker\\filedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27151877-EE9C-48DC-9D5B-08921F11AC95}|ASPWorker.csproj|solutionrelative:filedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27151877-EE9C-48DC-9D5B-08921F11AC95}|ASPWorker.csproj|c:\\users\\josuebolivar\\source\\repos\\aspworker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27151877-EE9C-48DC-9D5B-08921F11AC95}|ASPWorker.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27151877-EE9C-48DC-9D5B-08921F11AC95}|ASPWorker.csproj|c:\\users\\josuebolivar\\source\\repos\\aspworker\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27151877-EE9C-48DC-9D5B-08921F11AC95}|ASPWorker.csproj|solutionrelative:worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27151877-EE9C-48DC-9D5B-08921F11AC95}|ASPWorker.csproj|c:\\users\\josuebolivar\\source\\repos\\aspworker\\ifiledata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27151877-EE9C-48DC-9D5B-08921F11AC95}|ASPWorker.csproj|solutionrelative:ifiledata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\JosueBolivar\\source\\repos\\ASPWorker\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\JosueBolivar\\source\\repos\\ASPWorker\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-19T20:37:26.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\JosueBolivar\\source\\repos\\ASPWorker\\Worker.cs",
+              "RelativeDocumentMoniker": "Worker.cs",
+              "ToolTip": "C:\\Users\\JosueBolivar\\source\\repos\\ASPWorker\\Worker.cs",
+              "RelativeToolTip": "Worker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T18:46:00.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FileData.cs",
+              "DocumentMoniker": "C:\\Users\\JosueBolivar\\source\\repos\\ASPWorker\\FileData.cs",
+              "RelativeDocumentMoniker": "FileData.cs",
+              "ToolTip": "C:\\Users\\JosueBolivar\\source\\repos\\ASPWorker\\FileData.cs",
+              "RelativeToolTip": "FileData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T18:42:58.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IFileData.cs",
+              "DocumentMoniker": "C:\\Users\\JosueBolivar\\source\\repos\\ASPWorker\\IFileData.cs",
+              "RelativeDocumentMoniker": "IFileData.cs",
+              "ToolTip": "C:\\Users\\JosueBolivar\\source\\repos\\ASPWorker\\IFileData.cs",
+              "RelativeToolTip": "IFileData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T18:42:07.184Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
